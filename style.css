@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Ubuntu, sans-serif; color: #1b1f24; background: #f7f8fb; line-height: 1.55; }
+header { background: #fff; border-bottom: 1px solid #e2e5ea; }
+nav { max-width: 980px; margin: 0 auto; padding: 16px 24px; display: flex; gap: 24px; align-items: center; }
+nav .logo { font-weight: 700; color: #2f5bd3; letter-spacing: .5px; margin-right: auto; text-decoration: none; }
+nav a { color: #1b1f24; text-decoration: none; }
+nav a:hover { color: #2f5bd3; }
+main { max-width: 980px; margin: 0 auto; padding: 36px 24px 60px; }
+h1 { font-size: 2.1rem; margin: 0 0 8px; }
+.lead { color: #4b5563; font-size: 1.1rem; margin-top: 0; }
+.notice { background: #fff8e1; border: 1px solid #f0d78c; border-radius: 10px; padding: 12px 16px; margin: 20px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+.card { background: #fff; border: 1px solid #e2e5ea; border-radius: 12px; padding: 20px; }
+.card h3 { margin: 0 0 4px; }
+.price { font-size: 1.8rem; font-weight: 700; }
+.price small { font-size: .9rem; font-weight: 400; color: #6b7280; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #d5d9e0; padding: 10px; text-align: center; }
+th { background: #eef2fb; }
+td:first-child, th:first-child { text-align: left; }
+.fn { font-size: .85rem; color: #4b5563; }
+ul.docs li { margin: 8px 0; }
+details { background: #fff; border: 1px solid #e2e5ea; border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+summary { cursor: pointer; font-weight: 600; }
+img { max-width: 100%; border-radius: 12px; display: block; }
+footer { text-align: center; font-size: .8rem; color: #6b7280; padding: 24px; border-top: 1px solid #e2e5ea; }
